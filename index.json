@@ -1,5 +1,5 @@
 {
-  "generated": 1795323486,
+  "generated": 1796650128,
   "books": [
     {
       "group": "\"Barbarous Soviet Russia\"",
@@ -290,6 +290,16 @@
       "gutenberg_id": "37504"
     },
     {
+      "group": "In the South Seas Being an Account of Experiences and Observations in the Marquesas, Paumotus and Gilbert Islands in the Course of Two Cruises on the Yacht \"Casco\" () and the Schooner \"Equator\"",
+      "title": "in the Marquesas V1P",
+      "file": "In the South Seas Being an Account of Experiences and Observations in the Marquesas, Paumotus and Gilbert Islands in the Course of Two Cruises on the Yacht \"Casco\" () and the Schooner \"Equator\"/in the Marquesas V1P.txt",
+      "url": "https://oehrasa.github.io/Ashurbanipal/In%20the%20South%20Seas%20Being%20an%20Account%20of%20Experiences%20and%20Observations%20in%20the%20Marquesas%2C%20Paumotus%20and%20Gilbert%20Islands%20in%20the%20Course%20of%20Two%20Cruises%20on%20the%20Yacht%20%22Casco%22%20%28%29%20and%20the%20Schooner%20%22Equator%22/in%20the%20Marquesas%20V1P.txt",
+      "book_title": "In the South Seas\r\nBeing an Account of Experiences and Observations in the Marquesas, Paumotus and Gilbert Islands in the Course of Two Cruises on the Yacht \"Casco\" (1888) and the Schooner \"Equator\" (1889)",
+      "author": "Stevenson, Robert Louis, 1850-1894",
+      "source": "gutenberg",
+      "gutenberg_id": "464"
+    },
+    {
       "group": "Judgments of the Court of Appeal of New Zealand on Proceedings to Review Aspects of the Report of the Royal Commission of Inquiry into the Mount Erebus Aircraft Disaster C.A. ",
       "title": "E. Aircraft Disaster V1P",
       "file": "Judgments of the Court of Appeal of New Zealand on Proceedings to Review Aspects of the Report of the Royal Commission of Inquiry into the Mount Erebus Aircraft Disaster C.A. /E. Aircraft Disaster V1P.txt",
@@ -410,6 +420,16 @@
       "author": "Teller, Edward, 1908-2003; Latter, Albert L.",
       "source": "gutenberg",
       "gutenberg_id": "66408"
+    },
+    {
+      "group": "Rivers to the Sea",
+      "title": "Rivers to the Sea V1P",
+      "file": "Rivers to the Sea/Rivers to the Sea V1P.txt",
+      "url": "https://oehrasa.github.io/Ashurbanipal/Rivers%20to%20the%20Sea/Rivers%20to%20the%20Sea%20V1P.txt",
+      "book_title": "Rivers to the Sea",
+      "author": "Teasdale, Sara, 1884-1933",
+      "source": "gutenberg",
+      "gutenberg_id": "596"
     },
     {
       "group": "Rockets, Missiles, and Spacecraft of the National Air and Space Museum, Smithsonian Institution",
@@ -720,6 +740,16 @@
       "author": "White Sands Missile Range (N.M.). Public Affairs Office",
       "source": "gutenberg",
       "gutenberg_id": "278"
+    },
+    {
+      "group": "Twenty Thousand Leagues under the Sea",
+      "title": "Thousand Leagues under V1P",
+      "file": "Twenty Thousand Leagues under the Sea/Thousand Leagues under V1P.txt",
+      "url": "https://oehrasa.github.io/Ashurbanipal/Twenty%20Thousand%20Leagues%20under%20the%20Sea/Thousand%20Leagues%20under%20V1P.txt",
+      "book_title": "Twenty Thousand Leagues under the Sea",
+      "author": "Verne, Jules, 1828-1905",
+      "source": "gutenberg",
+      "gutenberg_id": "164"
     },
     {
       "group": "Ukraine under the Soviets",
