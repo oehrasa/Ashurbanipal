@@ -1,5 +1,5 @@
 {
-  "generated": 1796650128,
+  "generated": 1796650232,
   "books": [
     {
       "group": "\"Barbarous Soviet Russia\"",
@@ -790,6 +790,16 @@
       "author": "Hamilton, Cosmo, 1872?-1942",
       "source": "gutenberg",
       "gutenberg_id": "3641"
+    },
+    {
+      "group": "Workshop on Electronic Texts: Proceedings, June",
+      "title": "Workshop on Electronic V1P",
+      "file": "Workshop on Electronic Texts: Proceedings, June/Workshop on Electronic V1P.txt",
+      "url": "https://oehrasa.github.io/Ashurbanipal/Workshop%20on%20Electronic%20Texts%3A%20Proceedings%2C%20June/Workshop%20on%20Electronic%20V1P.txt",
+      "book_title": "Workshop on Electronic Texts: Proceedings, 9-10 June 1992",
+      "author": "Library of Congress; Daly, James, 1948- [Editor]",
+      "source": "gutenberg",
+      "gutenberg_id": "53"
     },
     {
       "group": "Youth and Sex: Dangers and Safeguards for Girls and Boys",
