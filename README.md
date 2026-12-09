@@ -11,3 +11,14 @@
 
 - Visit the Meteor Client Addon: [Bookies-Addon](https://github.com/oehrasa/Oehrasa-Bookies-Addon)
 - Python script that makes this possible: [Auto-Written-Book](https://github.com/oehrasa/Auto-Written-Book)
+
+## Contributing books
+
+This repo is the public library served at https://oehrasa.github.io/Ashurbanipal.
+`main` is publish-only; open PRs against `staging`.
+
+- Accepted in v1: Project Gutenberg texts (US public domain) only.
+- Submit `submissions/<id>/raw.txt` + `submission.json`; the raw text is cleaned by the maintainer's publish step.
+- CI validates file types, size, UTF-8, control/bidi characters, the schema, the hash, and that nothing outside `submissions/` changed.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules and the submission steps.
