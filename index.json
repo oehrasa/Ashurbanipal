@@ -1,5 +1,5 @@
 {
-  "generated": 1796650232,
+  "generated": 1796864185,
   "books": [
     {
       "group": "\"Barbarous Soviet Russia\"",
@@ -470,6 +470,16 @@
       "author": "Phillips, Carleton J.",
       "source": "gutenberg",
       "gutenberg_id": "40112"
+    },
+    {
+      "group": "Tama of the light country",
+      "title": "Tama light country V1P",
+      "file": "Tama of the light country/Tama light country V1P.txt",
+      "url": "https://oehrasa.github.io/Ashurbanipal/Tama%20of%20the%20light%20country/Tama%20light%20country%20V1P.txt",
+      "book_title": "Tama of the light country",
+      "author": "Cummings, Ray, 1887-1957",
+      "source": "gutenberg",
+      "gutenberg_id": "79620"
     },
     {
       "group": "Telling Fortunes By Tea Leaves: How to Read Your Fate in a Teacup",
