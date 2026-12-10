@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "source": "gutenberg",
+  "source_id": "79620",
+  "source_url": "https://www.gutenberg.org/ebooks/79620",
+  "license": "public-domain-us",
+  "public_domain_basis": "Published before 1929 (or otherwise public domain in the United States).",
+  "attestation": true,
+  "content_sha256": "f1bcf8281e8b947a4f907bf90de3e006e542deca5f7828ad4f52bc3c2468914f",
+  "note": "Example submission demonstrating the PR flow"
+}
