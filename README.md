@@ -18,7 +18,8 @@ This repo is the public library served at https://oehrasa.github.io/Ashurbanipal
 `main` is publish-only; open PRs against `staging`.
 
 - Accepted in v1: Project Gutenberg texts (US public domain) only.
-- Submit `submissions/<id>/raw.txt` + `submission.json`; the raw text is cleaned by the maintainer's publish step.
-- CI validates file types, size, UTF-8, control/bidi characters, the schema, the hash, and that nothing outside `submissions/` changed.
+- Submit `submissions/<id>/raw.txt` + `submission.json` with `awb submit --gutenberg-id <id> --pr`.
+- CI validates the bundle; the maintainer cleans and publishes it with
+  `awb publish ... --commit --push` and `awb promote`.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules and the submission steps.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full steps and rules.
